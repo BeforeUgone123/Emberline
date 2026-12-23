@@ -363,7 +363,7 @@ Origin 检查、会话数限制、进程组清理、`exit` 事件与心跳行为
 
 ## 开源协议
 
-本项目以 **MIT 协议**发布,见根目录 [LICENSE](./LICENSE)。
+本项目以 **MITNC-1.0（MIT + NO CLAUDE）协议**发布,见根目录 [LICENSE](./LICENSE)。
 
 第三方组件保留各自协议:
 

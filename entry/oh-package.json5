@@ -4,7 +4,7 @@
   "description": "FusionTerm entry module",
   "main": "",
   "author": "",
-  "license": "MIT",
+  "license": "LicenseRef-MITNC-1.0",
   "dependencies": {
     "libghostty-ohos": "file:../libghostty_ohos"
   }
